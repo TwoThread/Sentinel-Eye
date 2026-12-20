@@ -1,8 +1,8 @@
-# Sentinal Eye
+# Sentinel Eye
 
-Sentinal Eye is an edge computer vision prototype for NVIDIA Jetson Orin Nano Super. Two IMX219 cameras feed a Python pipeline that runs InsightFace on the Jetson GPU and matches faces against a local gallery. A browser control panel starts and stops capture, previews both camera feeds, and displays device metrics and per-camera processing rates.
+Sentinel Eye is an edge computer vision prototype for NVIDIA Jetson Orin Nano Super. Two IMX219 cameras feed a Python pipeline that runs InsightFace on the Jetson GPU and matches faces against a local gallery. A browser control panel starts and stops capture, previews both camera feeds, and displays device metrics and per-camera processing rates.
 
-![Sentinal Eye control panel switching between idle and running with simulated telemetry](docs/control-panel.gif)
+![Sentinel Eye control panel switching between idle and running with simulated telemetry](docs/control-panel.gif)
 
 The demo uses the actual control panel with simulated session state and telemetry. The numbers are sample data.
 
